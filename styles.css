@@ -1,0 +1,16 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr172430;
+    grid-template-rows: 80px 250px 1fr 100px ;
+
+}
+nav {
+background-color: crimson;
+height: 70px;
+
+}
